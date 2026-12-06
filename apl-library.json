@@ -1,0 +1,20 @@
+{
+  "name": "guard_core",
+  "package": "guard-core",
+  "version": "1.0.0",
+  "title": "مكتبة guard_core — مكتبة guard_core للغة APL للغة APL",
+  "description": "مكتبة guard_core للغة APL. كلمات عربية للغة APL تلف حزمة guard_core.",
+  "entry": "guard_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "guard-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "guard_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-guard_core"
+}
